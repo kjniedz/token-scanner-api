@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <!-- Header -->
+  <div class="popup-header">
+    <div class="popup-logo">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+      </svg>
+      <h1>Token Scanner <span class="popup-version">v2.0.3</span></h1>
+    </div>
+
+    <!-- Tier display -->
+    <div class="tier-bar">
+      <span class="tier-label">Current Plan</span>
+      <span class="tier-badge tier-free" id="tierBadge">FREE</span>
+    </div>
+    <div class="usage-info" id="usageInfo">Loading usage…</div>
+  </div>
+
+  <!-- Settings -->
+  <div class="popup-body">
+    <div class="setting-group">
+      <label for="backendUrl">Backend API URL</label>
+      <input type="url" id="backendUrl" placeholder="https://token-scanner-api-production.up.railway.app" spellcheck="false">
+    </div>
+
+    <div class="toggle-row">
+      <div>
+        <div class="toggle-label">Use Backend API</div>
+        <div class="toggle-desc">When off, uses local mock data</div>
+      </div>
+      <label class="toggle-switch">
+        <input type="checkbox" id="useBackend">
+        <span class="toggle-slider"></span>
+      </label>
+    </div>
+
+    <div class="toggle-row">
+      <div>
+        <div class="toggle-label">Auto-inject Button</div>
+        <div class="toggle-desc">Show "Scan Token" on Dexscreener</div>
+      </div>
+      <label class="toggle-switch">
+        <input type="checkbox" id="autoInject">
+        <span class="toggle-slider"></span>
+      </label>
+    </div>
+
+    <div class="save-status" id="saveStatus">✓ Settings saved</div>
+
+
+  </div>
+
+  <!-- Footer -->
+  <div class="popup-footer">
+    <span class="footer-link" id="footerWebsite">Website</span>
+    <span class="sep">•</span>
+    <span class="footer-link" id="footerDocs">Docs</span>
+    <span class="sep">•</span>
+    <span class="footer-link" id="footerSupport">Support</span>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
